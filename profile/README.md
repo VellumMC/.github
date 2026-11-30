@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/VellumMC/Vellum/main/branding/vellum-256.png" alt="Vellum" width="160" height="160">
+
 # Vellum
 
 [![Stars](https://img.shields.io/github/stars/VellumMC/Vellum?style=for-the-badge&logo=github)](https://github.com/VellumMC/Vellum/stargazers)
